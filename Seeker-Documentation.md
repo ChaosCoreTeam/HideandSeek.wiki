@@ -11,7 +11,7 @@ Passive; Runs faster as he shoots
 
 ***
 
-##Scouter - Tracker/Utility/Sniper
+## Scouter - Tracker/Utility/Sniper
 
 Speed: Average
 
