@@ -1,10 +1,15 @@
 ## Banshee - Support/Stealth
 Speed: Average
+
 Vanishing Pool: Average
+
 Health/Armor: 200/100
+
 Weapons: Rejuvinator Primary fire heals a single target at a fast rate, alt-fire requires 35% energy to emit a healing wave replenishing 25% to all nearby allies.
+
 Primary Ability; Life Support, (Uses healing energy as damage absorbtion) Banshee utilizes the energy of her weapon and suit to overdrive her own rejuvination system for the next 3 seconds(20 second cooldown)
 Secondary Ability; Energy Shield, Convert 50/100 energy into a shield absorbing all attacks for 3 seconds (30 second cooldown)
+
 Passive; Restoration Systems; Health is restored at faster rate and up to 100%. Medic's Armor: Armor only reduces 33% incoming damage
 
 Blazer - Mobility/Support
