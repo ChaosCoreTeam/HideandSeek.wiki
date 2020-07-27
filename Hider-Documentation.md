@@ -23,22 +23,33 @@ Secondary Ability; Recall, places a spot to recall to that lasts 3 seconds, must
 ***
 
 ## Guardian - Tank/Support
+
 Speed: High
+
 Vanishing Pool: Low
+
 Health/Armor: 200/300
+
 Primary weapon: Shield Knockback, Primary fire holds shield up and charges an attack to thrust an opponent away, when charged all the way it will stun the enemy.
+
 First Ability: SmokeScreen, throws a smoke bomb covering a large radius with smoke. (30 Second Cooldown)
 Second Ability: Guardian Shield, armor absorbs all incoming damage for the next 5 seconds(30 second cooldown)
+
 Passive: hold jump button for greater heights
 
 ***
 
 ## Illusionist - Stealth/Harass
+
 Speed: Average
+
 Vanishing Pool: Average
+
 Health/Armor: 125/200
+
 Weapon: Shoot Mirror Image/Lay Holoduke, Create Decoy
 First Ability; Disguise, Morph into a random seeker class lasting up until you manually return to base form, when in this form you can only move around without any abilities. (15 second cooldown once returning to base form)
+
 Secondary Ability; Shrink, shrinks self to reduce visibility at the cost of temporary lower health for the next 15 seconds or until user returns to base form by pressing this button again (30 second cooldown)
 
 ***
@@ -55,10 +66,16 @@ Passive; Higher air control
 ***
 
 ## Teleporter - Mobility/Stealth
+
 Speed: Average
+
 Vanishing Pool: Low
+
 Health/Armor: 200/200
+
 Primary Arm: Teleportation Device (Primary fire teleports you to the destination of impact and alt-fire shoots off a decoy shot) Translocator device (Primary fire send you to your translocation device, Alt-Fire sends allies or enemies to the translocation device), Translocator camera (changes player view to look at the translocator)
+
 First Ability; Translocation Destination, Pressing this button again after laying down the device will toggle to the built in camera.
+
 Secondary Ability; Overcharge, Improves the rate of fire and keeps the ammounition of the teleporter full for the next 7 seconds (60 second cooldown).
 Passive; increased recharge rate of ammo
