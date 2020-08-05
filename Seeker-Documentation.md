@@ -34,7 +34,7 @@ Weapons: Machinegun, Pipebombs
 
 First Ability; Tripmines, able to lay up to 3 at a time (stackable, rengenerates a new mine to be laid after 30 seconds).
 
-Second Ability; Turret, deploys a turret in an area for 20-30 seconds. (90 second cooldown)
+Second Ability; Turret, deploys a turret in an area for 20-30 seconds. (60 second cooldown)
 
 Passive; Above average jumping height
 
