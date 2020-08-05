@@ -13,6 +13,8 @@ Secondary Ability; Energy Shield, 100% Damage reduction based on Rejuvinator Ene
 
 Passive; Medic's Armor: Armor only reduces 33% incoming damage
 
+***
+
 ## Blazer - Mobility/Support
 
 Speed: Fastest
