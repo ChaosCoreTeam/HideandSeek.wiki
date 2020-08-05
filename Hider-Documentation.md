@@ -7,7 +7,7 @@ Health/Armor: 200/100
 
 Weapons: Rejuvinator Primary fire heals a single target at a fast rate, alt-fire requires 35% energy to emit a healing wave replenishing 25% to all nearby allies.
 
-Primary Ability; Life Support, Self healing ability that takes energy and turns it into health (no cooldown)
+Primary Ability; Life Support, Self healing ability that takes energy and turns it into health (15 seecond cooldown)
 
 Secondary Ability; Energy Shield, 100% Damage reduction based on Rejuvinator Energy (30 second cooldown)
 
