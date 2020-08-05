@@ -100,9 +100,9 @@ Secondary Arm: Translocation Destination, Lays down the Translocation device, yo
 First Ability; 
 
 Translocation Camera (Toggles between the the translocation destination camera view and the player view)
----
+
 OR
----
+
 Vanishing Recharge (Name to be changed), restores x amount of vanishing pool (Unless we think of a better ability, I don't really want to give him too much to work with)
 
 Secondary Ability; Overcharge, Improves the rate of fire and keeps the ammunition of the teleporter full for the next 7 seconds (45 second cooldown).
