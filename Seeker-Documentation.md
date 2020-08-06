@@ -59,6 +59,7 @@ Passive; - Is a robot and doesn't take environmental Damage
 Speed: Fast
 
 Weapons: Berserk Fist (No longer one shot, 80 damage)
+
 First Ability;  BloodLust, Gives temporary boost to speed and fire rate(25 second cooldown)
 
 Second Ability ; Charge, Thrusts self forward towards others and kills all in his path (30 second cooldown)
