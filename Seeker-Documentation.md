@@ -60,9 +60,10 @@ Speed: Fast
 
 Weapons: Berserk Fist (No longer one shot, 80 damage)
 
-First Ability;  BloodLust, Gives temporary boost to speed and fire rate(25 second cooldown)
+First Ability;  BloodLust, Gives temporary buff to speed, jump and fire rate for 3 seconds. (25 second cooldown)
 
 Second Ability ; Charge, Thrusts self forward towards others and kills all in his path (30 second cooldown)
+Note: this ability currently behaves differently as I'm not sure how to implement it this way.
 
 Passive; Extremely Fast and Strong
 
