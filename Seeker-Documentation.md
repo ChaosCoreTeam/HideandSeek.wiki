@@ -46,7 +46,7 @@ Speed: Slow
 
 Weapons: Plasma Gun, Grenades
 
-First Ability; Laser shot, instant shot doing medium damage from afar (railgun?) (cooldown 15 seconds)
+First Ability; Laser shot, instant shot doing medium damage from afar (railgun?) (cooldown 30 seconds)
 
 Second Ability; Pulls out the Duke3d Devestator and increases mobility for 10 seconds (cooldown 60 seconds)
 
