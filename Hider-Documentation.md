@@ -25,9 +25,9 @@ Health/Armor: 200/200
 
 Primary weapon: Clone, Fires a clone projectile that will disappear when it hits a wall.
 
-Primary Ability; Dash, small wave dash pushing the player forward stacks up to 3 times (10 second cooldown) 
+Primary Ability; Dash, small wave dash pushing the player forward stacks up to 3 times (10 second cooldown to generate a new stack) 
 
-Secondary Ability; Recall, places a spot to recall to that lasts 3 seconds, must press the button again to recall to the previous spot (20 second 
+Secondary Ability; Recall, places a spot to recall to that lasts 3 seconds to activate, If the player doesn't activate the recall no cooldown is provided. Must press the button again to recall to the previous spot (20 second cooldown)
 cooldown)
 
 ***
@@ -44,7 +44,7 @@ Primary weapon: Shield Knockback, Primary fire holds shield up with an energy au
 
 First Ability: SmokeScreen, throws a smoke bomb covering a large radius with smoke. (25 Second Cooldown)
 
-Second Ability: Guardian Shield, armor absorbs all incoming damage for the next 5 seconds (60 second cooldown)
+Second Ability: Guardian Shield, armor absorbs all incoming damage for the next 5 seconds (45 second cooldown)
 
 Passive: hold jump button for greater heights
 
@@ -58,7 +58,7 @@ Vanishing Pool: Average
 
 Health/Armor: 125/200
 
-Weapon: Shoot Mirror Image/Lay Holoduke, Create Decoy (Essentially ability to spawn a standing passable image that with secondary fire can turn vanishing on and off)
+Weapon: Holoduke/Create Decoy (Essentially ability to spawn a standing passable image that with secondary fire can turn vanishing on and off)
 
 First Ability; Disguise, Morph into a random seeker class lasting up until you manually return to base form, when in this form you can only move around without any abilities. (25 second cooldown once returning to base form)
 
