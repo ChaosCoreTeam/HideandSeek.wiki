@@ -18,8 +18,11 @@ Speed: Average
 
 Weapons: Rail Pistol and Knife
 
-First Ability; Hookshot, thrusts hider towards you. (15 second cooldown)
-Second Ability; Alert Marker, Alert sound and Sprite marker indicator that lasts 10 seconds (30 second cooldown)
+First Ability; Hookshot, thrusts hider towards you. (10 second cooldown)
+
+Second Ability; Alert Marker, Alert sound and Sprite marker indicator that lasts 10 seconds (15 second cooldown)
+
+Another idea; Air boost, boosts the scouter in the air so that he has a jump start for his jetpack.
 
 Passive; Jetpack and Radar
 
@@ -60,10 +63,9 @@ Speed: Fast
 
 Weapons: Berserk Fist (No longer one shot, 80 damage)
 
-First Ability;  BloodLust, Gives temporary buff to speed, jump and fire rate for 3 seconds. (25 second cooldown)
+First Ability;  Axes, Has a stack of 5 axes that throw at high speed, does 50 damage if it impacts, (10-15 second cooldown for next axe)
 
-Second Ability ; Charge, Thrusts self forward towards others and kills all in his path (30 second cooldown)
-Note: this ability currently behaves differently as I'm not sure how to implement it this way.
+Second Ability ; BloodLust, Gives temporary buff to speed, jump and fire rate for 3 seconds. (30 second cooldown)
 
 Passive; Extremely Fast and Strong
 
