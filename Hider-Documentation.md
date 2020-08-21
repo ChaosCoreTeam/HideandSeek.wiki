@@ -107,4 +107,6 @@ Vanishing Recharge (Name to be changed), restores x amount of vanishing pool (Un
 
 Secondary Ability; Overcharge, Improves the rate of fire and keeps the ammunition of the teleporter full for the next 7 seconds (45 second cooldown).
 
+Portal gun?
+
 Passive; increased recharge rate of ammo
