@@ -1,7 +1,8 @@
 ## Banshee - Support/Stealth
-Speed: Average
 
-Vanishing Pool: Average
+Speed: Fast
+
+Vanishing Pool: High
 
 Health/Armor: 200/100
 
@@ -34,7 +35,7 @@ cooldown)
 
 ## Guardian - Tank/Support
 
-Speed: High
+Speed: Fast
 
 Vanishing Pool: Low
 
@@ -46,7 +47,7 @@ First Ability: SmokeScreen, throws a smoke bomb covering a large radius with smo
 
 Second Ability: Guardian Shield, armor absorbs all incoming damage for the next 5 seconds (45 second cooldown)
 
-Passive: hold jump button for greater heights
+Passive: Hold jump button for greater heights
 
 ***
 
@@ -54,7 +55,7 @@ Passive: hold jump button for greater heights
 
 Speed: Average
 
-Vanishing Pool: Average
+Vanishing Pool: Low
 
 Health/Armor: 125/200
 
@@ -68,12 +69,11 @@ Secondary Ability; Shrink, shrinks self to reduce visibility at the cost of temp
 
 ## Rocketeer - Mobility/Harass
 
-
 Speed: Average
 
-Vanishing Pool: Medium
+Vanishing Pool: Average
 
-Health/Armor: 125/200
+Health/Armor: 200/200
 
 Weapons: Rocket Launcher
 
@@ -97,13 +97,7 @@ Primary Arm: Teleportation Device (Primary fire teleports you to the destination
 
 Secondary Arm: Translocation Destination, Lays down the Translocation device, you have 3 to work with the entire round. Translocation Devices are able to be destroyed.
 
-First Ability; 
-
-Translocation Camera (Toggles between the the translocation destination camera view and the player view)
-
-OR
-
-Vanishing Recharge (Name to be changed), restores x amount of vanishing pool (Unless we think of a better ability, I don't really want to give him too much to work with)
+First Ability; Translocation Camera (Toggles between the the translocation destination camera view and the player view)
 
 Secondary Ability; Overcharge, Improves the rate of fire and keeps the ammunition of the teleporter full for the next 7 seconds (45 second cooldown).
 
