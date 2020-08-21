@@ -79,4 +79,6 @@ Weapons: Shotgun & 2 charges of Polymorphism turning other characters into chick
 
 First Ability: Turns self into Lost Soul, has no abilities but can fly in this transformation cooldown is applied once returned to base form (25 seconds)
 
-Second Ability: Morph into Cybruiser, transforms self into a minotaur for 15 seconds with slower speed but greater damage (75 second cooldown).
+Second Ability: Morph into Cybruiser, transforms self into a baron equipped with a Rocket launcher and a railgun for 20 seconds with slower speed but greater damage (60 second cooldown)
+
+Passive: If standing still for 3-5 seconds, The polymorphist will go into a vanishing state to catch other hiders passing him off guard
